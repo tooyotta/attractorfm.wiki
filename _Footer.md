@@ -1,2 +1,3 @@
-©2021 [Naoya Toyota](https://naoyatoyota.com
+©2021 [Naoya Toyota](https://naoyatoyota.com)
+
 [attractor.fm](https://attractor.fm)
